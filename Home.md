@@ -1,1 +1,2 @@
-Welcome to the boldapp wiki!
+ * [Aikuma website](http://lp20.org/aikuma)
+ * [Management App](Management)
