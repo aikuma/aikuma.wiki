@@ -1,0 +1,1 @@
+This page contains the draft specification for a management app.
