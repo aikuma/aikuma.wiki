@@ -1,2 +1,2 @@
  * [Aikuma website](http://lp20.org/aikuma)
- * [Management App](Management)
+ * [[Management]] -- app for managing Aikuma data
