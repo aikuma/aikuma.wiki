@@ -1,4 +1,16 @@
-[Aikuma Wiki] (https://github.com/aikuma/aikuma/wiki) is on Aikuma project, not here!
+This wiki page hosts the background thinking for a new design of Aikuma.
 
- * [Aikuma website](http://lp20.org/aikuma)
- * [[Management]] -- app for managing Aikuma data
+* [[Actors]]
+* [[Archiving]]
+* [[Design Principles]]
+* [[Management]]
+* [[Metadata]]
+* [[Use Cases]]
+* [[Cloud Storage]]
+* [[File Storage]]
+* [[Fieldwork usage case]] - WIP
+
+## Other things
+
+* [[Hardware]]
+
