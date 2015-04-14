@@ -29,7 +29,7 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testrnrmf@gmail.com-source-preview.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source-metadata.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120.wav
-            ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-mapping.txt
+            ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-mapping.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-metadata.json
 
     social/
@@ -42,7 +42,7 @@ testslfle@gmail_com
             ualwfcixlzpu-testslfle@gmail.com.transcript.txt
             ualwfcixlzpu-testslfle@gmail.com-transcript-metadata.json
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120.wav
-            ualwfcixlzpu-testslfle@gmail.com-respeak-829120-mapping.txt
+            ualwfcixlzpu-testslfle@gmail.com-respeak-829120-mapping.json
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120-metadata.json
     social/
         ualwfcixlzpu-testrnrmf@gmail.com-source-like
@@ -53,7 +53,7 @@ testieoda@gmail_com
             ualwfcixlzpu-testieoda@gmail.com-transcript.txt
             ualwfcixlzpu-testieoda@gmail.com-transcript-metadata.json
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273.wav
-            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-mapping.txt
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-mapping.json
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-metadata.json
 ```
 
