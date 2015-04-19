@@ -8,8 +8,6 @@
 
 
 
-
-* [[Approval Use Case]]
 * [[Archiving Use Case]]
 * [[Deletion Use Case]]
 * [[Download Use Case]]
