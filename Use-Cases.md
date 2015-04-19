@@ -11,10 +11,12 @@ Requirement: Owner can see who has given the recording a star.
 
 Owner can export files for external archiving. Files are tagged, and all files with a tag are exported as a zipfile. The archived bundle may contain public files owned by others.
 
+## Deletion
+
+Owner can mark a file for deletion (so long as it has not yet been publicly shared). This results in the file being hidden from file listings, not actually deleted. A file may have been p2p-synced, and once the deletion flag is p2p-synced the file will no longer be visible.
 
 
 
-* [[Deletion Use Case]]
 * [[Download Use Case]]
 * [[Editing Metadata Use Case]]
 * [[Export Use Case]]
