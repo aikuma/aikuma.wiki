@@ -2,13 +2,18 @@
 
 ## Approval
 
-* The Owner reviews each file and its metadata, and approves it for public sharing
-* The Owner may need to check that particular Speakers or Approvers have given their ★
-* Req: Owner can see who has given the recording a star
+Owner reviews each file and its metadata, and approves it for public sharing.
+Owner may need to check that particular Speakers or Approvers have given their ★
+
+Requirement: Owner can see who has given the recording a star.
+
+## Archiving
+
+Owner can export files for external archiving. Files are tagged, and all files with a tag are exported as a zipfile. The archived bundle may contain public files owned by others.
 
 
 
-* [[Archiving Use Case]]
+
 * [[Deletion Use Case]]
 * [[Download Use Case]]
 * [[Editing Metadata Use Case]]
