@@ -7,10 +7,9 @@
  * the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
 
 ### Modes
-* administrator mode - becomes the hub, managing other phones?
- * must allow for loss of any individual phone, so no phone can be "special"
-* user mode - minimal functionality
-* lockdown mode - phone is locked to a small number of tasks, can't quit app easily?
+* administrator mode - allows viewing of deleted files, other special functionality
+* owner mode - default mode, allows full functionality
+* operator mode - owner can put into this mode, only allows specified functionality, app cannot be quit
 
 ### Data
 * for any data file on a phone, there is always corresponding metadata (so we can provide information to users, and so we know whether the file belongs to the current user, etc)
