@@ -15,9 +15,13 @@ Owner can export files for external archiving. Files are tagged, and all files w
 
 Owner can mark a file for deletion (so long as it has not yet been publicly shared). This results in the file being hidden from file listings, not actually deleted. A file may have been p2p-synced, and once the deletion flag is p2p-synced the file will no longer be visible.
 
+## Download
+
+Operator identifies files of interest, and queues them for download. The file and its associated metadata is downloaded next time the phone has bandwidth.
 
 
-* [[Download Use Case]]
+
+
 * [[Editing Metadata Use Case]]
 * [[Export Use Case]]
 * [[Group Use Case]]
