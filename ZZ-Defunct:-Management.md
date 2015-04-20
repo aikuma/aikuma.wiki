@@ -1,3 +1,5 @@
+_This page is defunct because key functionality is being incorporated into Aikuma_
+
 This page contains the draft specification for a management app.
 
 ### Requirements
