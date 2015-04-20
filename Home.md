@@ -1,7 +1,7 @@
 This wiki page hosts the ongoing work on Aikuma design.
 
-* [[Key Concepts]]
 * [[Personas]]
+* [[Key Concepts]]
 * [[Use Cases]]
 
 ### Technical stuff
