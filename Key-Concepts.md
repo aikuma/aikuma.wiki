@@ -1,14 +1,27 @@
+### Ownership
+
+* files belong to the Owner that they were created by (could be an Operator using someone else's phone)
+* only the owner of a file can share it publicly (archive it on the central cloud server)
+* it might be necessary to permit the ownership of a file to be transferred (from an Owner) or claimed (by an Owner, in case the original Owner is not available)
+
+### Storage
+
+* each device has its own local storage
+* each Owner has their own private Google Drive (where devices are synced)
+* publicly shared files live on a central Google Drive and can be accessed from Aikuma and the Web
+
 ### Projects
 
-* a set of phones being used in a documentation project, all with the same Owner (maybe off-grid)
+* a project can be implemented via a shared account (all phones signed in to a special project account) or just by having the phones owned by the same Owner
 * all files are p2p-synced across all phones, facilitating sharing of phones between Operators
+* project work may happen off-grid, so we use p2p-sync
 * the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
 * tasks are managed using tags
 
 ### Consent
 
 * informed consent is app-wide (not per file)
-* click-through agreement for owner
+* click-through agreement for Owner
 * speakers optionally associated with an informed-consent recording
 
 ### Privacy
