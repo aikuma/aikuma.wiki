@@ -1,5 +1,3 @@
-All of the following are "People" in terms of the Aikuma file structure.
-
 ### Owner
 
 The Owner is an individual owner of a phone who has installed the app. They might use it to archive their recordings, listen to archived recordings, or respeak or translate, etc.
