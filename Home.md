@@ -1,4 +1,4 @@
-This wiki page hosts the background thinking for a new design of Aikuma.
+This wiki page hosts the ongoing work on Aikuma design.
 
 * [[Design Principles]]
 * [[Management]]
