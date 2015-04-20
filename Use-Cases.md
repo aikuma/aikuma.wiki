@@ -13,7 +13,7 @@ Owner can export files for external archiving. Files are tagged, and all files w
 
 Owner can mark a file for deletion (so long as it has not yet been publicly shared). This results in the file being hidden from file listings, not actually deleted. A file may have been p2p-synced, and once the deletion flag is p2p-synced the file will no longer be visible.
 
-### Download
+### Download ✓
 
 Operator identifies files of interest, and queues them for download. The file and its associated metadata is downloaded next time the phone has bandwidth. This could result from query or from sharing.
 
@@ -36,7 +36,7 @@ Operator sees a feed of items including items on the device, and items that are 
 
 Owner can follow an item, a user, a language, or any other tag. New items appear in their feed. When a file is selected, it is queued for Download (see Download). 
 
-### Import
+### Import ✓
 
 Owner can import a source audio file and create a new item for it.
 
@@ -49,7 +49,7 @@ Owner reads a click-through document, covering their own informed consent, and a
 * TBD: ability to tag a recording as representing informed consent (could be an oral commentary on a file that says "if you agree please give your name etc"), could be informed consent of several people at once.
 * TBD: each Speaker has an informed consent flag and a link to file(s) that document their informed consent
 
-### Query
+### Query ✓
 
 Owner searches and browses the centrally stored items, by language, location, speaker, popularity, etc. When a file is selected, it is queued for Download (see Download). 
 
@@ -65,15 +65,15 @@ Owner can tag any file. Owner might tag the file with a tag that the owner is cu
 
 * TBD: are these tags public? (Check consensus practice on social bookmarking)
 
-### Restore
+### Restore ✓
 
 Owner can restore the contents of their phone. If the files were corrupted, the Owner can delete them (via USB) then restore from the cloud. If the device was lost, the Owner can obtain another phone, sign in, and restore from the cloud. User settings (e.g. languages being followed) are also restored.
 
 * TBD: files that were p2p-synced to another owner's phone could make their way back to the Owner's phone via the cloud
 
-### View Speaker
+### View Speaker ✓
 
-Owner can view a Speaker's metadata. Owner sees whether they are already following that person, and can follow/un-follow, in order to see that Speaker's activity in their stream. It is a separate act to download a file (see Download).
+Operator can view a Speaker's metadata, and see their activity.
 
 
 
