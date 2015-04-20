@@ -45,6 +45,12 @@ Owner can see the activity of each person, over time, and recognise their contri
 
 TBD: how to get permission / control this sharing (privacy issue)
 
+### Tag
+
+Owner can tag any file. Owner might tag the file with a tag that the owner is currently querying (so that it now shows up in their feed; a lightweight way to assign work).
+
+* TBD: are these tags public? (Check consensus practice on social bookmarking)
+
 ### Restore
 
 Owner can restore the contents of their phone. If the files were corrupted, the Owner can delete them (via USB) then restore from the cloud. If the device was lost, the Owner can obtain another phone, sign in, and restore from the cloud. User settings (e.g. languages being followed) are also restored.
