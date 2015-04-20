@@ -28,6 +28,12 @@ Owner edits the metadata for a speaker or a file, and a new version of the metad
 
 Owner can export a playlist, for the purpose of burning a CD or importing to iTunes. This creates a zipfile of audio and a contents page, in an export folder on the phone.
 
+### Import
+
+Owner can import a source audio file and create a new item for it.
+
+* TBD: how to support bulk import – currently requires reverse-engineering the file structure
+
 ### Informed Consent
 
 Owner reads a click-through document, covering their own informed consent, and asserting that they will obtain informed consent from Speakers.
