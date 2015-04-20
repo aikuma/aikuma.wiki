@@ -21,26 +21,26 @@ Capabilities:
 
 ### Operator
 
-The person who is operating the phone, to record themselves and others. They may be undertaking a respeaking or translation task. If an operator gives the phone to another person to use (e.g. for respeaking), that person becomes the operator (with minimal loss of context). The software must track the identity of the operator and link it to the materials that were recorded.
+The person who is operating the phone, to record themselves and others. They may be undertaking a respeaking or translation task. The software must track the identity of the operator and link it to the materials that were recorded.
 
-The operator may be a "paralinguist", trained (and possibly employed) by the owner (linguist) to perform language documentation tasks.
+A special case of an Operator is a "paralinguist", trained (and possibly employed) by the Owner (linguist) to perform language documentation tasks, and who is a trusted member of the speech community. 
 
 Capabilities:
 * able to use a smartphone
 * has basic literacy in one of the languages for which the app has been localised (assumed to be the ~20 most significant contact languages)
 * able to capture metadata for other speakers when they are recorded
-* may produce files not intended for archiving (during the course of demonstrating functionality, or even recording material for private purposes)
+* able to implement the process for documenting informed consent
+* may produce files not intended for archiving (e.g. for demonstrating functionality)
 * not required to have an online identity
-* has a close connection with the community, to readily engage Speakers
 
 ### Speaker
 
 Anyone whose voice is captured on the phone in a substantive or identifiable way (excludes such things as crowd noise).
 
 Capabilities:
-* able to give prior informed consent (if only via the Operator who asserts that it has been obtained; moral case)
+* able to give informed consent (if only via the Operator who asserts that it has been obtained; moral case)
 * able to document their informed consent somehow (e.g. click through a brief statement written in 20 languages; legal case)
-* does not necessarily have an email address (or a user_id)
+* not required to have an online identity
 
 ### Approver
 
@@ -53,10 +53,9 @@ The person who uses the phone for transcription work.
 Capabilities:
 * have a computer to connect the phone to
 * can establish a connection and operate a web browser
-* able to use the transcription tool, and literate in a relevant language
+* able to use the transcription tool; literate in a relevant language
 
 ### Public
 
 Someone who wants to consume content. They may follow a link to an archived item and they listen to it.
-
 
