@@ -12,6 +12,13 @@
 * click-through agreement for owner
 * speakers optionally associated with an informed-consent recording
 
+### Privacy
+
+* all files are private until publicly shared
+* however files can be p2p-synced, but this is only for the purpose of cloud sync (preservation in case of catastrophic loss)
+* owner can only see activity on the phones they own
+* anyone can see files that have been shared (count them, inspect their duration)
+
 ### Modes
 * administrator mode - allows viewing of deleted files, other special functionality
 * owner mode - default mode, allows full functionality
