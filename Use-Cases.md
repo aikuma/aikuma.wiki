@@ -51,9 +51,11 @@ Owner can restore the contents of their phone. If the files were corrupted, the 
 
 * TBD: files that were p2p-synced to another owner's phone could make their way back to the Owner's phone via the cloud
 
+### View Speaker
+
+Owner can view a Speaker's metadata. Owner sees whether they are already following that person, and can follow/un-follow, in order to see that Speaker's activity in their stream. It is a separate act to download a file (see Download).
 
 
-* [[View Person Use Case]]
 
 
 
