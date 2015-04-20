@@ -24,8 +24,12 @@ Owner edits the metadata for a speaker or a file, and a new version of the metad
 * TBD: filename convention
 * TBD: create issue for functionality, only looking at most recent metadata file
 
+### Export
 
-* [[Export Use Case]]
+Owner can export a playlist, for the purpose of burning a CD or importing to iTunes. This creates a zipfile of audio and a contents page, in an export folder on the phone.
+
+
+
 * [[Group Use Case]]
 * [[Informed Consent Use Case]]
 * [[Query Use Case]]
