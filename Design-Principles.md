@@ -1,10 +1,9 @@
 ### Documentation projects
 
-* there may be a cluster of phones being used in a documentation project (maybe off-grid)
- * all files are synchronised across all phones, facilitating sharing of phones between Operators
- * any of the phones can be switched to administrator mode (requires the Owner's authentication)
- * the decision to approve a file for archiving is pushed to all phones
- * the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
+* a set of phones being used in a documentation project (maybe off-grid)
+* all files are p2p-synced across all phones, facilitating sharing of phones between Operators
+* the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
+* tasks are managed using tags
 
 ### Consent
 
