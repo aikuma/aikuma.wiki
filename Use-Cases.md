@@ -28,6 +28,10 @@ Owner edits the metadata for a speaker or a file, and a new version of the metad
 
 Owner can export a playlist, for the purpose of burning a CD or importing to iTunes. This creates a zipfile of audio and a contents page, in an export folder on the phone.
 
+### Following
+
+Owner can follow an item, a user, a language, or any other tag. New items appear in their feed. When a file is selected, it is queued for Download (see Download). 
+
 ### Import
 
 Owner can import a source audio file and create a new item for it.
@@ -43,7 +47,7 @@ Owner reads a click-through document, covering their own informed consent, and a
 
 ### Query
 
-Owner searches and browses the centrally stored items, by language, location, speaker, popularity, etc. They may do this with spontaneous queries, and also with long-running queries (i.e. "follows"). When a file is selected, it is queued for Download (see Download).
+Owner searches and browses the centrally stored items, by language, location, speaker, popularity, etc. When a file is selected, it is queued for Download (see Download). 
 
 ### Tracking
 
