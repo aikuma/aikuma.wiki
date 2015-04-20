@@ -45,10 +45,14 @@ Owner can see the activity of each person, over time, and recognise their contri
 
 TBD: how to get permission / control this sharing (privacy issue)
 
+### Restore
+
+Owner can restore the contents of their phone. If the files were corrupted, the Owner can delete them (via USB) then restore from the cloud. If the device was lost, the Owner can obtain another phone, sign in, and restore from the cloud. User settings (e.g. languages being followed) are also restored.
+
+* TBD: files that were p2p-synced to another owner's phone could make their way back to the Owner's phone via the cloud
 
 
-* [[Recognition Use Case]]
-* [[Restore Use Case]]
+
 * [[View Person Use Case]]
 
 
