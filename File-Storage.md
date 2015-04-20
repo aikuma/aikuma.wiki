@@ -28,6 +28,7 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testrnrmf@gmail.com-source.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source-preview.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source-metadata.json
+            ualwfcixlzpu-testrnrmf@gmail.com-source-deleted.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120.wav
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-mapping.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-metadata.json
@@ -71,4 +72,3 @@ testieoda@gmail_com
     * Maybe the duplication of speakers between different owners is not a serious problem (in field location we will have multiple devices with the same user_id)
     * Maybe we can export the speakers from one user_id for use by another user_id?
 * we need a profile page for each speaker (but how to deal with the case when a speaker exists across two user_ids)
-
