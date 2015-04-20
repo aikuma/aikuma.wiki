@@ -1,6 +1,6 @@
-### Documentation projects
+### Projects
 
-* a set of phones being used in a documentation project (maybe off-grid)
+* a set of phones being used in a documentation project, all with the same Owner (maybe off-grid)
 * all files are p2p-synced across all phones, facilitating sharing of phones between Operators
 * the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
 * tasks are managed using tags
