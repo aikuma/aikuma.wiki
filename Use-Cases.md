@@ -39,6 +39,11 @@ Owner reads a click-through document, covering their own informed consent, and a
 
 Owner searches and browses the centrally stored items, by language, location, speaker, popularity, etc. They may do this with spontaneous queries, and also with long-running queries (i.e. "follows"). When a file is selected, it is queued for Download (see Download).
 
+### Tracking
+
+Owner can see the activity of each person, over time, and recognise their contribution (e.g. maybe compensation for work during the past 24 hours).
+
+TBD: how to get permission / control this sharing (privacy issue)
 
 
 
