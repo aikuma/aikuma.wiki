@@ -28,6 +28,10 @@ Owner edits the metadata for a speaker or a file, and a new version of the metad
 
 Owner can export a playlist, for the purpose of burning a CD or importing to iTunes. This creates a zipfile of audio and a contents page, in an export folder on the phone.
 
+### Feed
+
+Operator sees a feed of items including items on the device, and items that are the result of follows.
+
 ### Following
 
 Owner can follow an item, a user, a language, or any other tag. New items appear in their feed. When a file is selected, it is queued for Download (see Download). 
