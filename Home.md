@@ -1,13 +1,16 @@
 This wiki page hosts the ongoing work on Aikuma design.
 
-* [[Design Principles]]
-* [[Metadata]]
-* [[Use Cases]]
-* [[File Storage]]
+* [[Key Concepts]]
 * [[Personas]]
-* [[Fieldwork usage case]] - WIP
+* [[Use Cases]]
+
+### Technical stuff
+
+* [[File Storage]]
+* [[Metadata]]
 
 ## Other things
 
+* [[Fieldwork usage case]] - WIP
 * [[Hardware]]
 
