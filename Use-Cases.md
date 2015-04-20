@@ -25,19 +25,6 @@ Owner edits the metadata for a speaker or a file, and a new version of the metad
 * TBD: create issue for functionality, only looking at most recent metadata file
 
 
-becomes aware of the fact that some metadata is incorrect
-* Perhaps an Operator told them that the name of a Speaker was mis-spelt, or that a user photo needed to be replaced, or that a language was mis-identified
-
-Notes:
-* Only metadata corresponding to files owned by the Owner can be edited.
-
-### Requirements
-
-* Owner can edit the metadata
-
-
-
-* [[Editing Metadata Use Case]]
 * [[Export Use Case]]
 * [[Group Use Case]]
 * [[Informed Consent Use Case]]
