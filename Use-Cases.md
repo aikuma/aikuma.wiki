@@ -15,7 +15,7 @@ Owner can mark a file for deletion (so long as it has not yet been publicly shar
 
 ### Download
 
-Operator identifies files of interest, and queues them for download. The file and its associated metadata is downloaded next time the phone has bandwidth.
+Operator identifies files of interest, and queues them for download. The file and its associated metadata is downloaded next time the phone has bandwidth. This could result from query or from sharing.
 
 ### Editing metadata
 
@@ -35,9 +35,13 @@ Owner reads a click-through document, covering their own informed consent, and a
 * TBD: ability to tag a recording as representing informed consent (could be an oral commentary on a file that says "if you agree please give your name etc"), could be informed consent of several people at once.
 * TBD: each Speaker has an informed consent flag and a link to file(s) that document their informed consent
 
+### Query
+
+Owner searches and browses the centrally stored items, by language, location, speaker, popularity, etc. They may do this with spontaneous queries, and also with long-running queries (i.e. "follows"). When a file is selected, it is queued for Download (see Download).
 
 
-* [[Query Use Case]]
+
+
 * [[Recognition Use Case]]
 * [[Restore Use Case]]
 * [[View Person Use Case]]
