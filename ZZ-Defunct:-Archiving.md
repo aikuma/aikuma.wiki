@@ -1,3 +1,5 @@
+_This page is defunct because proper archiving functionality is outside the scope of Aikuma; collections can be managed via a shared account._
+
 ## Collections
 
 Every Owner has their own private collection, and all files they create or download are part of that collection. An Owner can create one or more public collections. These public collections are the unit for archiving. The process of approving a file for archiving is to add it to a public collection.
