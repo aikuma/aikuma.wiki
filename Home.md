@@ -9,7 +9,7 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[File Storage]]
 * [[Metadata]]
 
-## Other things
+### Other things
 
 * [[Fieldwork usage case]] - WIP
 * [[Hardware]]
