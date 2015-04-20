@@ -6,6 +6,12 @@
  * the decision to approve a file for archiving is pushed to all phones
  * the decision to follow a language or person is shared (so if one Operator does a follow, all Operators share this follow; this is because following involves downloads to the device and we treat the set of devices as one)
 
+### Consent
+
+* informed consent is app-wide (not per file)
+* click-through agreement for owner
+* speakers optionally associated with an informed-consent recording
+
 ### Modes
 * administrator mode - allows viewing of deleted files, other special functionality
 * owner mode - default mode, allows full functionality
