@@ -8,6 +8,7 @@ This wiki page hosts the ongoing work on Aikuma design.
 
 * [[File Storage]]
 * [[Metadata]]
+* Cloud: [Cloud Storage API|API]
 
 ### Other things
 
