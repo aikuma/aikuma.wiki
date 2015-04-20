@@ -42,7 +42,7 @@ Capabilities:
 
 ### Approver
 
-Someone who has a role in giving consent. Often approvers would be owners and speakers. However they may also be people who do not fall into any of the above categories, e.g. a village elder. It could be anyone who wants to have their approval documented, even if this is not strictly necessary. They may endorse a whole project, or an individual recording.
+Someone who has a role in giving consent. Often approvers would be owners and speakers. However they may also be people who do not fall into any of the above categories, e.g. a village elder. It could be anyone who wants to have their approval documented, even if this is not strictly necessary. Approval is assumed to be at the level of a project, not an individual recording.
 
 ### Transcriber
 
