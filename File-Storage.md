@@ -29,6 +29,7 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testrnrmf@gmail.com-source-preview.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source-metadata.json
             ualwfcixlzpu-testrnrmf@gmail.com-source-deleted.json
+            ualwfcixlzpu-testrnrmf@gmail.com-source-archived.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120.wav
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-mapping.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-metadata.json
