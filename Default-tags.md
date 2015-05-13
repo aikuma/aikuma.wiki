@@ -1,4 +1,4 @@
-Aikuma uses tags to classify recordings rather like one would use a hashtag on social media. Aikuma allows users to set up any tags they like but this page describes a set of default tags which are intended to align with the majority of linguistic fieldwork scenarios. O
+Aikuma uses tags to classify recordings rather like one would use a hashtag on social media. Aikuma allows users to set up any tags they like but this page describes a set of default tags which are intended to align with the majority of linguistic fieldwork scenarios. 
 
 ### OLAC discourse type tages
 
