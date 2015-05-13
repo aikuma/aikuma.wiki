@@ -3,6 +3,7 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[Personas]]
 * [[Key Concepts]]
 * [[Use Cases]]
+* [[Default tags]]
 
 ### Technical stuff
 
