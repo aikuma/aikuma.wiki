@@ -6,13 +6,22 @@ This consists of a storage version, then the user id (email address associated w
 
 ```
 aikuma/
-    v01/
+    v02/
         t/
             te/
                testrnrmf@gmail.com/
                    items/
-                   social/
+                   social/      <--- may need to move?
                    speakers/
+        admin/                  <--- proposed
+            testrnrmf@gmail.com/
+                items/
+                    ualwfcixlzpu/
+                        ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-deleted.json
+            testslfle@gmail_com/
+                items/
+                    ualwfcixlzpu/
+                        ualwfcixlzpu-testieoda@gmail.com-interpret-839273-deleted.json
 ```
 
 ## Lower Level
