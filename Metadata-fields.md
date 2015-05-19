@@ -20,7 +20,11 @@ Depositor
 
 #Access protocol
 
-This is an exclusive access field. 
+In WaySay this specifies a pattern of access rights in accordance with existing archives. The choices are 
+None, AILCA, AILLA, ANLA, ELAR, REAP, TLA or Custom.
+
+#Description Documents
+
+An arbitrary list of links to documents. SayMore assumes that they will be local files. URLs make more sense.
 
 
-In the right pane, click the down arrow and then click None, AILCA, AILLA, ANLA, ELAR, REAP, TLA or Custom
