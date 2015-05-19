@@ -1,8 +1,8 @@
-This page is intended to present a set of metadata fields in line with linguistic best practice. It's not the same as the page at [[Metadata]] which describes specific fields in Aikuma's JSON files.
+This page describes common metadata fields taken from SayMore as an example of good practice. From these we can deduce:
 
-It's not clear how these should be recorded in Aikuma. By listing metadata fields here we might gain some insight into how they can be recorded and appropriately associated with files, sessions (?) and projects.
+1. Recording of project based metadata is out-of-scope of Aikuma. Aikuma is focused on what can be accomplished by end-users. Project-based metadata happens downstream after significant curation of the corpus.
 
-These fields have been initially taken from SayMore, an application which focuses on recording metadata for any number of files.
+2. Lengthy per-session descriptions are accomplished via audio commentary, and then made accessible through respeaking and translation. If linguistic descriptions are needed then they will take place outside of Aikuma, associated with sessions via a unique ID.
 
 #Sessions
 
