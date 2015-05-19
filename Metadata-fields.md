@@ -4,47 +4,23 @@ It's not clear how these should be recorded in Aikuma. By listing metadata field
 
 These fields have been initially taken from SayMore, an application which focuses on recording metadata for any number of files.
 
-# Project metadata 
-
-Title
-Description
-Location/Address
-Region
-Country
-Continent
-Contact person
-Funding project title
-Date available
-Rights holder
-Depositor
-
-##Access protocol
-
-In WaySay this specifies a pattern of access rights in accordance with existing archives. The choices are 
-None, AILCA, AILLA, ANLA, ELAR, REAP, TLA or Custom.
-
-##Description Documents
-
-An arbitrary list of links to documents. SayMore assumes that they will be local files. URLs make more sense. SayMore also has another 'other' documents section. 
-
-##Progress
-
-Appear to be automatically generated based on activity statistics. Include fields such as number sessions and people. Total recording volume in primary recordings, respeaking, oral translation. 
-
 #Sessions
 
 This set of metadata is associated with each session in SayMore. A session can consist of a group of files of any type. In the Aikuma model this would be data associated with the primary recording.
 
-* ID: simple name of session, used to create ID.session file. Looks like it's supposed to be small, numeric possibly.
-* Title: Full text title of the session
-* Date: Self explanatory
-* Setting: A description of the background of the session
-* People: Self explanatory
-* Location: Self explanatory
-* Genre: Somewhat like OLAC discourse types but it seems they have other entries like Language Play. Can create your own.
+* ID: Handle of session. Aikuma automatically creates. It would be helpful to be able to access this so it can be added as a handle in an external collection of metadata.
+
+* Title: Full text title of the session, the name in Aikuma. I question this. People don't like to type it on phones, they tend to be very simplistic.
+* Date: Date of recording of primary recording. Needs to be timezoned.
+* Setting: A description of the background of the session. Would probably be an audio commentary in Aikuma.
+* People: We propose that this doesn't get in the way on Aikuma. Needs to be editable. 
+* Location: Aikuma, we suppose GPS lock. SayMore is a defined location text, like the village name. We think that major collection sites can be captured in tags.
+* Genre: Like OLAC discourse types but it seems they have other entries like Language Play. Can create your own.
 * Access: E.g. restricted to whome, male only etc. Drop down list is empty at first but will show previously selected entries.
 * Situation: Unclear, large text box
-* Description: Large text box. Perhaps these are akin to field notes?
+* Description: Large text box. Aikuma should represent both situation and description in an audio commentary. A facilitating worker probably wants to type something out externally, e.g. in excel or saymore, associated with the correct id and so on.
+
+
 
 
 
