@@ -1,8 +1,8 @@
 This page describes common metadata fields taken from SayMore as an example of good practice. From these we can deduce:
 
 1. Recording of project based metadata is out-of-scope of Aikuma. Aikuma is focused on what can be accomplished by end-users. Project-based metadata happens downstream after significant curation of the corpus.
-
-2. Lengthy per-session descriptions are accomplished via audio commentary, and then made accessible through respeaking and translation. If linguistic descriptions are needed then they will take place outside of Aikuma, associated with sessions via a unique ID.
+2. Lengthy per-session descriptions are accomplished via audio commentary, and then made accessible through respeaking and translation. 
+3. Written descriptions (field notes) are anticipated to be recorded outside of Aikuma but associated with the Aikuma sessions via a unique ID.
 
 #Sessions
 
