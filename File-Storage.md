@@ -46,6 +46,7 @@ testrnrmf@gmail_com/
         ualwfcixlzpu/  <--- proposed
             ualwfcixlzpu-testrnrmf@gmail.com-source-creation_story
             ualwfcixlzpu-testrnrmf@gmail.com-source-iso639_kor
+            ualwfcixlzpu-testrnrmf@gmail.com-source-speaker_JSLFOEPSOVKW
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-ilikethis
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-ilikethis-deleted
     speakers/
