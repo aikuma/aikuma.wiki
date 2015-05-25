@@ -42,8 +42,12 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120.wav
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-mapping.json
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-metadata.json
-
     social/
+        ualwfcixlzpu/  <--- proposed
+            ualwfcixlzpu-testrnrmf@gmail.com-source-creation_story
+            ualwfcixlzpu-testrnrmf@gmail.com-source-iso639_kor
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-ilikethis
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-ilikethis-deleted
     speakers/
         JSLFOEPSOVKW/
         JFKLEPELWXAE/
@@ -56,8 +60,9 @@ testslfle@gmail_com
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120-mapping.json
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120-metadata.json
     social/
-        ualwfcixlzpu-testrnrmf@gmail.com-source-like
-        ualwfcixlzpu-testieoda@gmail.com-interpret-839273-report
+        ualwfcixlzpu/
+            ualwfcixlzpu-testrnrmf@gmail.com-source-like
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-report
 testieoda@gmail_com
     items/
         ualwfcixlzpu/
