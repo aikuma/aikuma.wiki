@@ -1,12 +1,12 @@
-## Metadata filename format
+## Recording-Metadata filename format
 
-- (Recording name) + "-metadata.json"
+- (Recording filename) + "-metadata.json"
 - Created for recordings
 - Examples:
 `kxwkyliqzkek-hjkh365@gmail.com-source-metadata.json`, 
-`pkaruynyggdl-testrnrmf@gmail.com-respeaking-191869-metadata.json`
+`pkaruynyggdl-testrnrmf@gmail.com-respeak-191869-metadata.json`
 
-## Metadata structure (JSON: Key:Value pairs)
+## Recording Metadata structure (JSON: Key:Value pairs)
 
 - format : vnd.wave / mp4 (String)
 - location : \[latitude, longitude\] (2-length JSON array of floating-point numbers)
@@ -31,3 +31,21 @@
 `{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "speakers":["SLKZGNBJOBGW"], "date":"2015-03-20T13:16:17Z", "suffix":"", "file_type":"source", "version":"v01", "samplerate":16000, "languages":["ara","eng"], "source":null, "bits_per_sample":16, "item_id":"kxwkyliqzkek", "name":"lan", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"hjkh365@gmail.com", "duration_msec":884}`, 
 
 `{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "speakers":["XRTILAONHJLB"], "date":"2015-02-28T03:36:59Z", "suffix":"191869", "file_type":"respeaking", "version":"v01", "samplerate":16000, "languages":["eng"], "source":"v01-pkaruynyggdl-testrnrmf@gmail.com-source", "bits_per_sample":16, "item_id":"pkaruynyggdl", "name":"", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"testrnrmf@gmail.com", "duration_msec":11593}`
+
+## Speaker-Metadata filename format
+
+- (Speaker ID) + "-metadata.json"
+- Created for speakers
+- Examples:
+`OUGRGYNVNFES-metadata.json`
+
+## Speaker-Metadata structure (JSON: Key:Value pairs)
+
+- id : Speaker ID (String)
+- languages : \[languageA-code, languageB-code, ...\] (JSON array of language codes)
+- user_id : User ID (String)
+- version : v01 / v02 / ... (String)
+- name : description of the file (String)
+- Examples:
+
+`{"id":"OUGRGYNVNFES","languages":["eng","fra","hin"],"user_id":"testrnrmf@gmail.com","version":"v02","name":"v2"}`
