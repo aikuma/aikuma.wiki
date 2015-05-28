@@ -74,6 +74,8 @@ testieoda@gmail_com
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-metadata.json
 ```
 
+Preview wav files are the first 15-seconds of the source recording.
+
 ## Notes
 
 * app needs to store mapping from a user_id to the speaker_id for that user
