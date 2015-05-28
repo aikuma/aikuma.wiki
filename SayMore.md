@@ -4,7 +4,7 @@ It's desirable to support export from Aikuma into SayMore for those who are usin
 
 ## Basic behavior
 
-Saymore places it's files within a SayMore folder created in the user's Documents folder.Within SayMore there are folders which correspond to SayMore projects. Any project changes are automatically saved. Open/create opens a dialog which shows previous projects. It also offers the ability to browse for a project in another location. I presume having done that that SayMore changes will update this other location.
+SayMore places it's files within a SayMore folder created in the user's Documents folder.Within SayMore there are folders which correspond to SayMore projects. Any project changes are automatically saved. Open/create opens a dialog which shows previous projects. It also offers the ability to browse for a project in another location. I presume having done that that SayMore changes will update this other location.
 
 ## Basic file structure
 
@@ -59,7 +59,6 @@ Test/
         13.9_to_15.957_Careful.wav
         
 ```
-
 ## Discussion
 
 By implementing a basic SayMore export, we'll also have implemented a minimal way to get data into ELAN. ELAN's XML format is more involved but it's not particularly difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
