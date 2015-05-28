@@ -31,28 +31,37 @@ SayMore/
                 ...
         ProjectTitle.sprj  (XML file)
 ```
-
-Preliminary conclusions: This basic structure and format is child's play. SayMore basically just copies any kind of file associated with a session into the folder. If the file is playable media then a metadata XML file is created and an ELAN-format XML file. This file contains segmentation information and the transcripts.
-
-So in a nutshell, by implementing a basic SayMore export, we'll also have implemented a minimal way to get data into ELAN. ELAN's XML format is more involved but it's not particularly difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
+The basic structure and format is simple. SayMore copies any kind of file associated with a session (add file) into the folder. If the file is playable media then a metadata XML file is created and an ELAN-format XML file. This file contains segmentation information and the transcripts. To work on video files, SayMore will first extract a wav from the video. This is discussed in the next example.
 
 ## File structure with respeaking
 
+In SayMore one can load up any audio file (and it nicely extracts audio from MP4 video files too) and segment the audio in a number of ways. I used the careful speech tool to do this on a test video. This resulted in:
 
+```
+Test/
+    Sessions/
+        1/
+            1.session
+            VIDfile_Source.mp4
+            VIDfile_Source.mp4.meta
+            VIDfile_Source_StandardAudio.wav
+            VIDfile_Source_StandardAudio.wav.meta
+            VIDfile_Source_StandardAudio.wav.annotations.eaf
+            VIDfile_Source_StandardAudio.wav.oralAnnotations.wav
+            VIDfile_Source_StandardAudio.wav.oralAnnotations.wav.meta
+        VIDfile_Source_StandardAudio.wav_Annotations/
+        0_to_2.5_Careful.wav
+        2.5_to_4.3_Careful.wav
+        4.3_to_6.7_Careful.wav
+        6.7_to_9.1_Careful.wav
+        9.1_to_11.4_Careful.wav
+        11.4_to_13.9_Careful.wav
+        13.9_to_15.957_Careful.wav
+        
+```
 
 ## Discussion
 
-It would also seem to be a perfectly reasonable candidate for having Aikuma just export an entire SayMore project folder, much as that doesn't really appeal to me. I don't think merging with an existing SayMore project being worked on is a big issue. In fact... there are a bunch of helpful workflow flags in SayMore that could potentially be associated with Aikuma workflow flags.
+By implementing a basic SayMore export, we'll also have implemented a minimal way to get data into ELAN. ELAN's XML format is more involved but it's not particularly difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
 
 
-
-
-
-
-
-
-
-
-Part 2, the specifics of interleaved oral commentary. This is more involved. 
-
-In SayMore one can load up any audio file (and it nicely extracts audio from MP4 video files too) and segment the audio in a number of ways. I used the careful speech tool to do this on a test video. This resulted in:
