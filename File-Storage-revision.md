@@ -19,14 +19,16 @@ aikuma/
     v02/
         user.google.com/ (replace @, risky to use in filenames)
             itemindex.xml
-            userindex.xml
+            speakerindex.xml
             items/
                 humanreadablebit-uniqueid/
                     index.xml (not just source files but all of the respeaking files too, and mapping info also goes in here)
                     humanreadablebit-uniqueid-S.xml (previously -source.metadata)
-                    humanreadablebit-uniqueid-C.xml (doesn't exist, meant to mean commentary)
-                    humanreadablebit-uniqueid-R.xml (meant to mean respeak or translation, this has mapping data inside it)
+                    humanreadablebit-uniqueid-C.xml (meant to mean commentary)
+                    humanreadablebit-uniqueid-R.xml (meant to mean respeak or translation, this has mapping data inside)
             speakers/
                 actualname-uniqueid/
                     actualname-uniqueid.xml (we know it's metadata)
 ```
+
+The structure is pleasant to navigate raw. Ditch some redundant filename stuff like the account and instead insert something that makes it easier for a human to find something. All metadata can simply be opened in a text editor. Anything acting on the data does not need to resort to directory scans to find files. 
