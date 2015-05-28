@@ -11,7 +11,7 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[File Storage]]
 * [[Metadata]]
 * Cloud: [[Architecture|Cloud Server Architecture]], [[API|Cloud Server API]], [[Development|Cloud Server Development]]
-** [[SayMore]] Discusses SayMore data format to facilitate Aikuma -> SayMore export
+* [[SayMore]] Discusses SayMore data format to facilitate Aikuma -> SayMore export
 
 ### Other things
 
