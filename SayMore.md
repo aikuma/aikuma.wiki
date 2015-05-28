@@ -36,6 +36,7 @@ SayMore/
         ProjectTitle.sprj  (XML file)
 ```
 
+Note that _Photo and _Source have been added to files that have been copied and renamed or automatically generated. 
 
 ## File structure with respeaking
 
