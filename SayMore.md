@@ -4,7 +4,11 @@ It's desirable to support export from Aikuma into SayMore for those who are usin
 
 ## Basic behavior
 
-SayMore places it's files within a SayMore folder created in the user's Documents folder.Within SayMore there are folders which correspond to SayMore projects. Any project changes are automatically saved. Open/create opens a dialog which shows previous projects. It also offers the ability to browse for a project in another location. I presume having done that that SayMore changes will update this other location.
+SayMore places it's files within a SayMore folder created in the user's Documents folder.Within SayMore there are folders which correspond to SayMore projects. Any project changes are automatically saved. Open/create opens a dialog which shows previous projects. It also offers the ability to browse for a project in another location. I presume having done that, SayMore changes will update the files in the chosen location.
+
+The basic structure and format is simple. SayMore copies any kind of file associated with a session (add file) into the folder. If the file is playable media then a metadata XML file is created and an ELAN-format XML file. This file contains segmentation information and the transcripts. To work on video files, SayMore will first extract a wav from the video. 
+
+SayMore relies heavily on human readable file names that represent meaningful metadata. This reflects current practice in linguistic fieldwork (Nick T speaks about appropriate filenames in field methods courses, PARADISEC standards define meaningful filenames and so on).
 
 ## Basic file structure
 
@@ -31,7 +35,7 @@ SayMore/
                 ...
         ProjectTitle.sprj  (XML file)
 ```
-The basic structure and format is simple. SayMore copies any kind of file associated with a session (add file) into the folder. If the file is playable media then a metadata XML file is created and an ELAN-format XML file. This file contains segmentation information and the transcripts. To work on video files, SayMore will first extract a wav from the video. This is discussed in the next example.
+
 
 ## File structure with respeaking
 
@@ -62,5 +66,4 @@ Test/
 ## Discussion
 
 By implementing a basic SayMore export, we'll also have implemented a minimal way to get data into ELAN. ELAN's XML format is more involved but it's not particularly difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
-
 
