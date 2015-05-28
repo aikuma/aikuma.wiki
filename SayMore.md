@@ -70,6 +70,19 @@ Within SayMore the files are presented in a nested arrangement. Clicking on the 
 
 ![](http://www.plothatching.com/uni/saymoreannotations.png)
 
-## Discussion
+## ELAN format
 
-By implementing a basic SayMore export, we'll also have implemented a minimal way to get data into ELAN. ELAN's XML format is more involved but it's not particularly difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
+Implementing a basic SayMore export also involves exporting to an ELAN format. ELAN's XML format is more involved but at a basic level it's not difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
+
+Unclear how careful speech and translation tiers are represented. ELAN can be enormously complicated in this regard. Essentially ELAN users will have to put up with whatever tier structure is being exported by SayMore.
+
+To be investigated further...
+
+## Main points
+
+* No impediment to a basic export of Aikuma data into SayMore's format.
+* Some wav data processing required to create SayMore's intermediary files, such as individual wavs for segments and the intermediary stereo wav
+* SayMore uses the presence of particular files to update an automatic workflow indicator, but this can also be done manually. I suggest manual will be best for now.
+ 
+
+
