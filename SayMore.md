@@ -8,7 +8,7 @@ SayMore places it's files within a SayMore folder created in the user's Document
 
 The basic structure and format is simple. SayMore copies any kind of file associated with a session (add file) into the folder. If the file is playable media then a metadata XML file is created and an ELAN-format XML file. This file contains segmentation information and the transcripts. To work on video files, SayMore will first extract a wav from the video. 
 
-SayMore relies heavily on human readable file names that represent meaningful metadata. This reflects current practice in linguistic fieldwork (Nick T speaks about appropriate filenames in field methods courses, PARADISEC standards define meaningful filenames and so on).
+SayMore relies heavily on human readable file names that represent meaningful metadata. This reflects current practice in linguistic fieldwork (Nick T speaks about appropriate file names in field methods courses, PARADISEC standards define meaningful filenames and so on). This extends towards the workflow management depending on particular aspects of file names. 
 
 ## Basic file structure
 
