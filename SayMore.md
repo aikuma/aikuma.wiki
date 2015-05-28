@@ -40,7 +40,7 @@ Note that _Photo and _Source have been added to files that have been copied and 
 
 ## File structure with respeaking
 
-In SayMore one can load up any audio file (and it nicely extracts audio from MP4 video files too) and segment the audio in a number of ways. I used the careful speech tool to do this on a test video. This resulted in:
+In SayMore one can load up any audio file (and it nicely extracts audio from MP4 video files too) and segment the audio in a number of ways. I used the careful speech tool to do this on a test video called VIDfile in a session id of '1': This resulted in:
 
 ```
 Test/
