@@ -66,6 +66,8 @@ Test/
 
 The way SayMore handles oral annotations is a little eccentric and appears ot be influenced by the original BOLD specification. When using the careful speech tool, the recorded audio from the respeaker microphone is recorded into a series of mono .wav files in a folder with meaningful time-based filenames. However  VIDfile_Source_StandardAudio.wav.oralAnnotations.wav, in this example, is a stereo audio file with the original speech in the left channel and respoken speech in the right channel, non-overlapping. 
 
+Within SayMore the files are presented in a nested arrangement. Clicking on the OralAnnotations file offers the view pictured below. When the audio is played from the preview window it is mono, switching between source and respeaking. Presumably it is doing this from the VIDfile_Source_StandardAudio.wav.oralAnnotations.wav file by switching left/right channels rather than seeking within the other files (why else create this file?).
+
 ![](http://www.plothatching.com/uni/saymoreannotations.png)
 
 ## Discussion
