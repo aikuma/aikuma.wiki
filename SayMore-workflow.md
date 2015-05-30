@@ -27,14 +27,16 @@ There are three possibilities:
 ### Workflow proposal
 
 1. We handle translation quality inside Aikuma using the oral functionality that's already there.
-2. We perform a dedicated source transcription, with clearspeech when available.
-3. We perform a dedicated translation transcription
+2. We perform a dedicated source transcription (option 1), with careful speech when available (see note)
+3. We perform a dedicated translation transcription (option 2)
 
-This is justified to make best use of Aikuma scalability (our laptop is not bottle neck in the process of quality control of translations). People who can transcribe the source language are utilised to the fullest extent and are not rapidly switching between languages and input methods (Latin and Chinese for example). A transcription of the translation is a transcription of a widely spoken language and can be performed more easily (and cheaply).
+This is justified to make best use of Aikuma scalability (our laptop is not bottle neck in the process of quality control of translations). People who can transcribe the source language concentrate on this task rather than transcribing the more widely-spoken language. 
+
+This also avoids rapidly switching between languages and input methods (Latin and Chinese for example). A transcription of the translation can be undertaken by people who are easier to find. It would, for example, be very easy and cheap to find people to transcribe a Chinese translation.
 
 We can then MERGE the two transcriptions into a single ELAN .eaf file with tiers that have their own segmentation.
 
-
+Note: Native speakers are unlikely to need careful speech at all. It's more likely that careful speech will be helpful to a field linguist who is still developing a phonological inventory and so on. They will probably want to import the careful speech into something like Praat or ELAN.
 
 
 
