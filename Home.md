@@ -13,10 +13,9 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[Metadata]]
 * Cloud: [[Architecture|Cloud Server Architecture]], [[API|Cloud Server API]], [[Development|Cloud Server Development]]
 * [[SayMore]] Discusses SayMore data format to facilitate Aikuma -> SayMore export
-* [[SayMore workflow]]
 
 ### Other things
 
 * [[Fieldwork usage case]] - WIP
 * [[Hardware]]
-
+* [[SayMore workflow]]
