@@ -2,7 +2,7 @@
 
 In the context of linguistic fieldwork we must not only gather oral recordings, respeaking and translation but we must also make this material accessible with rich metadata records. We should also recruit participants to perform written transcriptions where possible, although this activity doesn't have to be limited to fieldwork sites.
 
-In the global scheme of things we imagine being able to do transcriptions on mobile devices and on web-sites in the cloud where we can recruit speakers more widely. However these features remain down the road. For now, Aikuma-powered linguistic fieldwork will need to use other tools to facilitate organising of materials, maintaining metadata and facilitating transcriptions. Additionally, managing project workflow is a key concern.
+In the global scheme of things we imagine being able to do transcriptions on mobile devices and on web-sites in the cloud where we can recruit speakers more widely. However these features remain down the road. For now, Aikuma-powered linguistic fieldwork will need to use other tools to facilitate organising of materials, maintaining metadata and facilitating transcriptions. Additionally, it's desirable to adopt tools that provide a way to manage project workflow.
 
 ### Choice of SayMore
 
