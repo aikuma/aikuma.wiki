@@ -32,9 +32,9 @@ There are three possibilities:
 
 This is justified to make best use of Aikuma scalability (our laptop is not bottle neck in the process of quality control of translations). People who can transcribe the source language concentrate on this task rather than transcribing the more widely-spoken language. 
 
-This also avoids rapidly switching between languages and input methods (Latin and Chinese for example). A transcription of the translation can be undertaken by people who are easier to find. It would, for example, be very easy and cheap to find people to transcribe a Chinese translation.
+This also avoids rapidly switching between languages and input methods (Latin and Chinese for example). A transcription of the translation can be undertaken by people who are easier to find. For example: it's easy and cheap to find people to crowdsource online transcription of English or Chinese translations etc.
 
-We can then MERGE the two transcriptions into a single ELAN .eaf file with tiers that have their own segmentation.
+We can then _merge_ the two transcriptions into a single ELAN .eaf file with tiers that have their own segmentation. 
 
 Note: Native speakers are unlikely to need careful speech at all. It's more likely that careful speech will be helpful to a field linguist who is still developing a phonological inventory and so on. They will probably want to import the careful speech into something like Praat or ELAN.
 
