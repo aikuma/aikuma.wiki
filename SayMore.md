@@ -83,5 +83,10 @@ To be investigated further...
 * No impediment to a basic export of Aikuma data into SayMore's format.
 * Some wav data processing required to create SayMore's intermediary files, such as individual wavs for segments and the intermediary stereo wav
 * SayMore uses the presence of particular files to update an automatic workflow indicator, but this can also be done manually. I suggest manual will be best for now.
- 
+
+## Limitations
+
+* SayMore's uses a single segmentation. Careful speech and respeaking use the same segmentation.
+
+
 
