@@ -70,6 +70,12 @@ Within SayMore the files are presented in a nested arrangement. Clicking on the 
 
 ![](http://www.plothatching.com/uni/saymoreannotations.png)
 
+## SayMore oral annotations
+
+SayMore automatically creates a new wav file out of three audio sources; the main source, the careful speech file and the translation file. This is an oddball three-channel wav. At this point it may not be necessary to create this file in a SayMore export since SayMore creates it as soon as the user accesses the source.wav.oralAnnotations.wav file (it's created with zero length after using one of the segmentation tools).
+
+SayMore also creates a folder as shown in the above structure, where a number of wav files are made, corresponding to one file per segment. These files probably do need to be created. 
+
 ## ELAN format
 
 Implementing a basic SayMore export also involves exporting to an ELAN format. ELAN's XML format is more involved but at a basic level it's not difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
