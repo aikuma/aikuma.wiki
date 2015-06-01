@@ -48,4 +48,4 @@
 - name : description of the file (String)
 - Examples:
 
-`{"id":"OUGRGYNVNFES","languages":["eng","fra","hin"],"user_id":"testrnrmf@gmail.com","version":"v02","name":"v2"}`
+`{"id":"OUGRGYNVNFES","languages":["eng","fra","hin"],"user_id":"testrnrmf@gmail.com","version":"v02","name":"John Smith"}`
