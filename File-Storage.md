@@ -35,6 +35,7 @@ testrnrmf@gmail_com/
     items/
         ualwfcixlzpu/
             ualwfcixlzpu-testrnrmf@gmail.com-source.wav
+            ualwfcixlzpu-testrnrmf@gmail.com-source.jpg
             ualwfcixlzpu-testrnrmf@gmail.com-source-preview.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source-metadata.json
             ualwfcixlzpu-testrnrmf@gmail.com-source-deleted.json
