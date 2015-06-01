@@ -1,8 +1,6 @@
 ### Ownership
 
 * files belong to the Owner that they were created by (could be an Operator using someone else's phone)
-* only the owner of a file can share it publicly (archive it on the central cloud server)
-* it might be necessary to permit the ownership of a file to be transferred (from an Owner) or claimed (by an Owner, in case the original Owner is not available)
 
 ### Items
 
@@ -16,6 +14,12 @@
 * each device has its own local storage
 * each Owner has their own private Google Drive (where devices are synced)
 * publicly shared files live on a central Google Drive and can be accessed from Aikuma and the Web
+
+### Sharing
+
+* public sharing = centrally archived: only the owner of a file can publicly share it
+* external sharing = share a link to the publicly shared item: anyone can do this so long as it is already publicly shared
+* private sharing = share the file via private cloud sharing: anyone can privately share any file on their device
 
 ### Projects
 
@@ -52,4 +56,3 @@
   * e.g. a listener wants to suggest a better way to phrase something, or make a factual correction
 * a _respeaking_ is a careful phrase-by-phrase repeat of the original source, in the same language; the source is slowed down by default
 * an _interpretation_ is a sentence-by-sentence spontaneous translation into another language (usually a widely spoken language)
-
