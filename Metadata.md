@@ -11,13 +11,13 @@
 - format : vnd.wave / mp4 (String)
 - location : \[latitude, longitude\] (2-length JSON array of floating-point numbers)
 - android_id : Android ID (String)
-- speakers : \[speakerA-ID, speakerB-ID, ...\] (JSON array of speakers' IDs)
+- speakers : \[speakerA-ID, speakerB-ID, ...\] –– **TO BE DELETED**
 - date : Creation date  (String)
 - suffix : "" / 6-digit respeaking-number (String)
 - file_type : source / respeaking (String)
 - version : v01 / v02 / ... (String)
 - samplerate : 16000 (Integer)
-- languages : \[languageA-code, languageB-code, ...\] (JSON array of language codes)
+- languages : \[languageA-code, languageB-code, ...\] –– **TO BE DELETED**
 - source : null / (version)-(item ID)-(user account)-source (String)
 - bits_per_sample : 16 (Integer)
 - item_id : item ID (String)
