@@ -51,8 +51,8 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom_ilikethis
             ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom_ilikethis-deleted
     speakers/
-        JSLFOEPSOVKW/
-        JFKLEPELWXAE/
+        JSLFOEPSOVKW.json  <--- proposed
+        JFKLEPELWXAE.json  <--- proposed
 testslfle@gmail_com
     items/
         ualwfcixlzpu/
