@@ -42,7 +42,7 @@
 ## Speaker-Metadata structure (JSON: Key:Value pairs)
 
 - id : Speaker ID (String)
-- languages : \[languageA-code, languageB-code, ...\] (JSON array of language codes)
+- languages : \[languageA-code, languageB-code, ...\] –– **TO BE DELETED**
 - user_id : User ID (String)
 - version : v01 / v02 / ... (String)
 - name : description of the file (String)
