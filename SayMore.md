@@ -80,9 +80,9 @@ SayMore also creates a folder as shown in the above structure, where a number of
 
 Implementing a basic SayMore export also involves exporting to an ELAN format. ELAN's XML format is more involved but at a basic level it's not difficult. Segments are first specified in TIME_SLOT with id handles, annotations are given elsewhere with the same id handles. 
 
-Unclear how careful speech and translation tiers are represented. ELAN can be enormously complicated in this regard. Essentially ELAN users will have to put up with whatever tier structure is being exported by SayMore.
+ELAN can be enormously complicated in this regard but it's very easy to represent exactly what Aikuma has recorded, e.g. any number of annotations on any number of time aligned tiers. 
 
-To be investigated further...
+SayMore has implemented a limited subset with two tiers, one time aligned transcription and one reference transcription referencing the segments of the transcription. There are some eccentricities in the SayMore implementation, see below. (The pympi module will not work and needs to be modified)
 
 ## Main points
 
