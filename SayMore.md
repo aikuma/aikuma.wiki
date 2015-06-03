@@ -92,7 +92,15 @@ To be investigated further...
 
 ## Limitations
 
-* SayMore's uses a single segmentation. Careful speech and respeaking use the same segmentation.
+* SayMore's uses a single segmentation. Careful speech and respeaking must use the same segmentation.
+* Eccentric way of storing derived files (respeaking, annotation). They must be chopped up into wav files for each segment and it's very fussy about the filenames, e.g. 0_to_2.15_Careful.wav
+* Segmentation boundaries are rounded to 50ms
+* Sensitive to the order of annotations in Elan EAF files, e.g. ignores time alignment values
+* SayMore does not provide front and centre fields for languages, e.g. of translations and so on. Can probably be specified in custom fields.
+
+
+
+
 
 
 
