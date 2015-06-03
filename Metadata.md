@@ -14,14 +14,14 @@
 - speakers : \[speakerA-ID, speakerB-ID, ...\] –– **TO BE DELETED**
 - date : Creation date  (String)
 - suffix : "" / 6-digit respeaking-number (String)
-- file_type : source / respeaking (String)
+- file_type : source / respeak / interpret (String)
 - version : v01 / v02 / ... (String)
 - samplerate : 16000 (Integer)
 - languages : \[languageA-code, languageB-code, ...\] –– **TO BE DELETED**
 - source : null / (version)-(item ID)-(user account)-source (String)
 - bits_per_sample : 16 (Integer)
 - item_id : item ID (String)
-- name : description of the file (String)
+- name : description, title of the source recording / "" (String)
 - device : (Manufacturer name)-(Model name) (String)
 - num_channels : 1 (Integer)
 - user_id : User ID (String)
