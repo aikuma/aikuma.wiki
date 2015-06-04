@@ -45,11 +45,14 @@ testrnrmf@gmail_com/
             ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-metadata.json
     social/
         ualwfcixlzpu/  <--- proposed
-            ualwfcixlzpu-testrnrmf@gmail.com-source-creation_story
+            ualwfcixlzpu-testrnrmf@gmail.com-source-custom-creation_story
             ualwfcixlzpu-testrnrmf@gmail.com-source-iso639_kor
-            ualwfcixlzpu-testrnrmf@gmail.com-source-aikuma_JSLFOEPSOVKW
-            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom_ilikethis
-            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom_ilikethis-deleted
+            ualwfcixlzpu-testrnrmf@gmail.com-source-speaker-JSLFOEPSOVKW
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom-i_like_this
+            ualwfcixlzpu-testieoda@gmail.com-interpret-839273-custom-i_like_this-deleted
+            ualwfcixlzpu-testrnrmf@gmail.com-source-like
+            ualwfcixlzpu-testrnrmf@gmail.com-source-dislike
+            ualwfcixlzpu-testrnrmf@gmail.com-source-flag
     speakers/
         JSLFOEPSOVKW.json  <--- proposed
         JFKLEPELWXAE.json  <--- proposed
