@@ -22,6 +22,7 @@
 - bits_per_sample : 16 (Integer)
 - item_id : item ID (String)
 - name : description, title of the source recording / "" (String)
+- comments : free text (String) (optional)
 - device : (Manufacturer name)-(Model name) (String)
 - num_channels : 1 (Integer)
 - user_id : User ID (String)
@@ -43,9 +44,11 @@
 
 - id : Speaker ID (String)
 - languages : \[languageA-code, languageB-code, ...\] –– **TO BE DELETED**
+- date : Creation date  (String)
 - user_id : User ID (String)
 - version : v01 / v02 / ... (String)
-- name : description of the file (String)
+- name : name of the speaker (String)
+- comments : free text (String) (optional)
 - Examples:
 
 `{"id":"OUGRGYNVNFES","languages":["eng","fra","hin"],"user_id":"testrnrmf@gmail.com","version":"v02","name":"John Smith"}`
