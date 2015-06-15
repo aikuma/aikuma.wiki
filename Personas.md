@@ -42,16 +42,11 @@ Capabilities:
 
 ### Approver
 
-Someone who has a role in giving consent. Often approvers would be owners and speakers. However they may also be people who do not fall into any of the above categories, e.g. a village elder. It could be anyone who wants to have their approval documented, even if this is not strictly necessary. Approval is assumed to be at the level of a project, not an individual recording.
+Someone who has a role in giving consent. Often approvers would be owners and speakers. However they may also be people who do not fall into any of the above categories, e.g. a village elder. It could be anyone who wants to have their approval documented, even if this is not strictly necessary.
 
 ### Transcriber
 
-The person who uses the phone for transcription work.
-
-Capabilities:
-* have a computer to connect the phone to
-* can establish a connection and operate a web browser
-* able to use the transcription tool; literate in a relevant language
+(to be added)
 
 ### Public
 
