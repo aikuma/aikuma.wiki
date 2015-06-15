@@ -18,7 +18,7 @@ I suggest we need one metadata format that may optionally contain mapping data i
 aikuma/
     languages.xml
     index.xml (contains list of accounts, and list of items)
-    v02/
+    v03/
         user.google.com/ (replace @, risky to use in filenames)
             itemindex.xml
             speakerindex.xml
