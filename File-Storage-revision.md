@@ -1,14 +1,16 @@
-There are multiple issues with Aikuma's local file storage at present, here's a non-exhaustive list:
+There are some issues with Aikuma's local file storage:
 
-* Metadata are non-prettified json, this is difficult to read by humans and is not linguistic best practice (XML)
-* Root index.json has redundant -Source for each entry
-* Strange folder structure /a/ai/aikuma.test@gmail.com/idxxxx ... is set up for a very large number of aikuma accounts, this is never going to be the case on the local device, but rather it's more likely to be the case on the number of files. Is this a cloud storage structure making it's way to local devices?
+Update: This has been paired back to take account of v2 and some discussion. Added social folder. None of these issues are serious.
+
+* Metadata are non-prettified json, this is difficult to read by humans and is not established practice in common linguistic software (XML) 
 * There is no general index of files within an item, you have to scan the directory
 * Mapping file is a different format, a text file
-* List of languages is a different format, a csv file
-* Very long filenames with redundant data such as the google account, but no way to associate folders with names of items, or names of people
+* The social folder is based on zero-length files where the tag is a component of the filename 
+* Very long filenames with redundant data such as the google account, with no way for a human to associate folders with names of items, or names of people
 
-Why do we care? Well, because at the moment things like "-respeaking" look imminently redundant given the addition of per-source commentary and so on. At the moment this must be scanned from filenames. I suggest we need one metadata format that may optionally contain mapping data if the file being described is of a respeaking type. We can then simply expand upon this XML format later rather than having to come up with different file name schemes.
+In essence we have a curious mix of using the FS as a database (particularly the social directory) and Aikuma variables in a Json file. 
+
+I suggest we need one metadata format that may optionally contain mapping data if the file being described is of a respeaking type. We can then simply expand upon this XML format later rather than having to come up with different file name schemes. Particularly since the current filename scheme is quite space inefficient with a good deal of redundant data.
 
 ## Preliminary proposal
 
@@ -29,6 +31,11 @@ aikuma/
             speakers/
                 actualname-uniqueid/
                     actualname-uniqueid.xml (we know it's metadata)
+            social/
+                humanreadablebit-uniqueid/
+                    metadata.xml (or .json)
 ```
 
 The structure is pleasant to navigate raw. Ditch some redundant filename stuff like the account and instead insert something that makes it easier for a human to find something. All metadata can simply be opened in a text editor. Anything acting on the data does not need to resort to directory scans to find files. 
+
+
