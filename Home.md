@@ -18,4 +18,5 @@ This wiki page hosts the ongoing work on Aikuma design.
 
 * [[Fieldwork usage case]] - WIP
 * [[Hardware]]
-* [[SayMore workflow]] - This is a discussion of using SayMore to perform transcriptions on data from Aikuma
+* [[SayMore workflow]] - Using SayMore to perform transcriptions on data from Aikuma
+* [[UI proposal]]
