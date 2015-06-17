@@ -36,6 +36,12 @@ If pictures, speakers, text entries  and per-file commentary are not present the
 
 The second row of the action bar is essentially the same as the current long-press UI. E.g. Share, tag, respeak, interpret. I suggest that there will be a way to group respeak, interpret, commentary so that the user knows they will be adding a new recording under the action bar. Perhaps an integrated + in the icons.
 
+![](http://s2.postimg.org/4rm3gmmop/uiproposal_itemview.png)
+
+This example shows a two-row approach to buttons. The top row offers status indications (here green/red bars) to prompt the user to directly activate the tasks. The second row is intended to represent the actions of the current long-press bar. There is currently some crossover. They will more likely just be a two-row bar. 
+
+The expand icon underneath the derived recording would open out something like the second bar, e.g. the current long-press bar.
+
 ## Anticipating issues
 
 "This uses a lot of screen real estate"
