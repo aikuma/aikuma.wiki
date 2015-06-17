@@ -32,7 +32,7 @@ If pictures, speakers, text entries  and per-file commentary are not present the
 
 The second row of the action bar is essentially the same as the current long-press UI. E.g. Share, tag, respeak, interpret. I suggest that there will be a way to group respeak, interpret, commentary so that the user knows they will be adding a new recording under the action bar. Perhaps an integrated + in the icons.
 
-## Anticipating criticism
+## Anticipating issues
 
 "This uses a lot of screen real estate"
 
