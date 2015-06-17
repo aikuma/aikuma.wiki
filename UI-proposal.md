@@ -14,6 +14,10 @@ I propose that the list item entry (of primary recording) is expanded with notif
 
 UI options: This notification at a minimal level could simply be a flashing red exclamation mark, or something suitably attention grabbing. Alternatively it could be a segmented-bar which progresses depending on how many of the optional activities have been performed. For now I suggest a single 'needs more work' prompt will suffice.
 
+![](http://s17.postimg.org/mpyvvslwv/uiproposal_main.png)
+
+In this example of the item list, a general warning icon is presented as well as colour coded icons for key metadata. 
+
 ## The item view
 
 Within the expanded item view we present an action bar similar to the current long-press action bar. The critical difference is that the action bar is *always* present directly underneath the primary recording. This is justified for two reasons:
