@@ -16,7 +16,7 @@ UI options: This notification at a minimal level could simply be a flashing red 
 
 ![](http://s17.postimg.org/mpyvvslwv/uiproposal_main.png)
 
-In this example of the item list, a general warning icon is presented as well as colour coded icons for key metadata. 
+In this example of the item list, a general warning icon is presented as well as colour coded icons for key metadata. Only the warning icon is essential.
 
 ## The item view
 
