@@ -27,9 +27,9 @@
 - duration_msec : Recording duration in msec (Integer)
 - Examples:
 
-`{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "date":"2015-03-20T13:16:17Z", "suffix":"", "file_type":"source", "version":"v01", "samplerate":16000, "source":null, "bits_per_sample":16, "item_id":"kxwkyliqzkek", "name":"lan", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"hjkh365@gmail.com", "duration_msec":884}`, 
+`{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "date":"2015-03-20T13:16:17Z", "suffix":"", "file_type":"source", "version":"v01", "samplerate":16000, "source":null, "bits_per_sample":16, "item_id":"kxwkyliqzkek", "title":"lan", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"hjkh365@gmail.com", "duration_msec":884}`, 
 
-`{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "speakers":["XRTILAONHJLB"], "date":"2015-02-28T03:36:59Z", "suffix":"191869", "file_type":"respeaking", "version":"v01", "samplerate":16000, "languages":["eng"], "source":"v01-pkaruynyggdl-testrnrmf@gmail.com-source", "bits_per_sample":16, "item_id":"pkaruynyggdl", "name":"", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"testrnrmf@gmail.com", "duration_msec":11593}`
+`{"format":"vnd.wave", "location":[-37.80116496,144.98398879], "android_id":"bc6e547795b44430", "speakers":["XRTILAONHJLB"], "date":"2015-02-28T03:36:59Z", "suffix":"191869", "file_type":"respeaking", "version":"v01", "samplerate":16000, "languages":["eng"], "source":"v01-pkaruynyggdl-testrnrmf@gmail.com-source", "bits_per_sample":16, "item_id":"pkaruynyggdl", "title":"", "device":"LGE-NEXUS 5", "num_channels":1, "user_id":"testrnrmf@gmail.com", "duration_msec":11593}`
 
 ## Speaker-Metadata filename format
 
