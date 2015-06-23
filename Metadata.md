@@ -19,7 +19,7 @@
 - source : null / (version)-(item ID)-(user account)-source (String)
 - bits_per_sample : 16 (Integer)
 - item_id : item ID (String)
-- name : description, title of the source recording / "" (String)
+- title : description, title of the source recording / "" (String)
 - comments : free text (String) (optional)
 - device : (Manufacturer name)-(Model name) (String)
 - num_channels : 1 (Integer)
