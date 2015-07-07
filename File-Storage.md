@@ -6,13 +6,11 @@ This consists of a storage version, then the user id (email address associated w
 
 ```
 aikuma/
-    v02/
-        t/
-            te/
-               testrnrmf@gmail.com/
-                   items/
-                   social/      <--- may need to move?
-                   speakers/
+    v03/
+        testrnrmf@gmail.com/
+           items/
+           social/      <--- may need to move?
+           speakers/
         admin/                  <--- proposed
             testrnrmf@gmail.com/
                 items/
