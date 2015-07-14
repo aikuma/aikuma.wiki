@@ -18,6 +18,7 @@
 - samplerate : 16000 (Integer)
 - source : null / (version)-(item ID)-(user account)-source (String)
 - bits_per_sample : 16 (Integer)
+- checksum : 32? (Integer)
 - item_id : item ID (String)
 - title : description, title of the source recording / "" (String)
 - comments : free text (String) (optional)
