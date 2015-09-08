@@ -4,7 +4,6 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[Key Concepts]]
 * [[Use Cases]]
 * [[Default tags]]
-* [[Metadata fields]]
 
 ### Technical stuff
 
