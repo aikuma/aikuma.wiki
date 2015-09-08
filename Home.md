@@ -5,7 +5,7 @@ This wiki page hosts the ongoing work on Aikuma design.
 * [[Use Cases]]
 * [[Default tags]]
 
-### Technical stuff
+### Technical details
 
 * [[File Storage]]
 * [[File Storage revision]] - discussion of shortcomings and possible new version
