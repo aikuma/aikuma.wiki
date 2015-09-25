@@ -4,10 +4,12 @@
 
 ### Items
 
-* an item is a source recording and its associated metadata, plus any spoken annotations (respeakings, translations)
+* an item is a source recording and its associated metadata, plus any spoken annotations (respeakings, translations, aka derivative files)
 * an item is identified using an arbitrary, globally unique 12-letter lowercase string
 * an item contains files owned by one or more Owners
 * if an item has not yet been shared, it can only have files owned by a single Owner
+* NEW: items are the unit for searching and downloading
+* NEW: files (audio+tags) are the unit of sharing
 
 ### Storage
 
