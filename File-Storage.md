@@ -32,7 +32,7 @@ NEW: item_id is now 16 characters long
 ```
 testrnrmf@gmail_com/
     items/
-        ualwfcixlzpu/
+        ualwfcixlzpuzxcv/
             ualwfcixlzpu-testrnrmf@gmail.com-source.wav
             ualwfcixlzpu-testrnrmf@gmail.com-source.jpg
             ualwfcixlzpu-testrnrmf@gmail.com-source-preview.wav
