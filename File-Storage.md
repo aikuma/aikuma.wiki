@@ -14,12 +14,12 @@ aikuma/
         admin/                  <--- proposed
             testrnrmf@gmail.com/
                 items/
-                    ualwfcixlzpu/
-                        ualwfcixlzpu-testrnrmf@gmail.com-comment-829120-deleted.json
+                    ualwfcixlzpuzxcv/
+                        ualwfcixlzpuzxcv-testrnrmf@gmail.com-comment-829120-deleted.json
             testslfle@gmail_com/
                 items/
-                    ualwfcixlzpu/
-                        ualwfcixlzpu-testieoda@gmail.com-interpret-839273-deleted.json
+                    ualwfcixlzpuzxcv/
+                        ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-deleted.json
 ```
 
 ## Lower Level
@@ -28,6 +28,7 @@ Issue: length of item id (can we use a longer hash of the metadata?)
 
 Issue: globally unique filenames so that pathnames are just a convenient organization but can be dispensed with for certain uses (e.g. a linguist pulls all files for an item into a single directory)
 
+NEW: item_id is now 16 characters long
 ```
 testrnrmf@gmail_com/
     items/
