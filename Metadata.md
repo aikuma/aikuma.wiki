@@ -16,7 +16,7 @@
 - file_type : source / respeak / interpret (String)
 - version : v01 / v02 / ... (String)
 - samplerate : 16000 (Integer)
-- ~~source : null / (version)-(item ID)-(user account)-source (String)~~
+- source : null / (version)-(item ID)-(user account)-source (String)
 - bits_per_sample : 16 (Integer)
 - checksum : 32? (Integer)
 - item_id : item ID (String)
