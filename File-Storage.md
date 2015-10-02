@@ -11,20 +11,15 @@ aikuma/
            items/
            social/      <--- may need to move?
            speakers/
-        admin/                  <--- proposed
+        admin/                  <--- just for users of this phone (synced to other phones they use)
             testsnrmf@gmail_com/
                 private_share/
                     ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-testslfle@gmail_com
                 deletion/
-                    alwfcixlzpuzxcv-testrnrmf@gmail.com-comment-829120-deleted.json
-            testrnrmf@gmail.com/
-                items/
-                    ualwfcixlzpuzxcv/
-                        ualwfcixlzpuzxcv-testrnrmf@gmail.com-comment-829120-deleted.json
+                    ualwfcixlzpuzxcv-testrnrmf@gmail.com-comment-829120-deleted.json
             testslfle@gmail_com/
-                items/
-                    ualwfcixlzpuzxcv/
-                        ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-deleted.json
+                deletion/
+                    ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-deleted.json
 ```
 
 ## Lower Level
