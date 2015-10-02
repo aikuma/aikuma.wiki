@@ -13,8 +13,8 @@ aikuma/
            speakers/
         admin/                  <--- proposed
             private_share/
-                testslfle@gmail_com
-                    ualwfcixlzpu-testrnrmf@gmail.com-source.wav
+                testsnrmf@gmail_com/
+                    ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-testslfle@gmail_com
             testrnrmf@gmail.com/
                 items/
                     ualwfcixlzpuzxcv/
