@@ -15,6 +15,8 @@ aikuma/
             testsnrmf@gmail_com/
                 private_share/
                     ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-testslfle@gmail_com
+                deletion/
+                    alwfcixlzpuzxcv-testrnrmf@gmail.com-comment-829120-deleted.json
             testrnrmf@gmail.com/
                 items/
                     ualwfcixlzpuzxcv/
