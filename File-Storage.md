@@ -12,6 +12,9 @@ aikuma/
            social/      <--- may need to move?
            speakers/
         admin/                  <--- proposed
+            private_share/
+                testslfle@gmail_com
+                    ualwfcixlzpu-testrnrmf@gmail.com-source.wav
             testrnrmf@gmail.com/
                 items/
                     ualwfcixlzpuzxcv/
