@@ -12,8 +12,8 @@ aikuma/
            social/      <--- may need to move?
            speakers/
         admin/                  <--- proposed
-            private_share/
-                testsnrmf@gmail_com/
+            testsnrmf@gmail_com/
+                private_share/
                     ualwfcixlzpuzxcv-testieoda@gmail.com-interpret-839273-testslfle@gmail_com
             testrnrmf@gmail.com/
                 items/
