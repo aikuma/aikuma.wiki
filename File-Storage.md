@@ -65,6 +65,8 @@ testslfle@gmail_com
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120.wav
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120-mapping.json
             ualwfcixlzpu-testslfle@gmail.com-respeak-829120-metadata.json
+            ualwfcixlzpu-testslfle@gmail.com-segment-829120.json
+            ualwfcixlzpu-testslfle@gmail.com-segment-829120-metadata.json
     social/
         ualwfcixlzpu/
             ualwfcixlzpu-testrnrmf@gmail.com-source-like
